@@ -1,0 +1,956 @@
+[24.021s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[24.021s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], lookup_in_workspace=False, cargo_args=None, clean_build=False, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, meson_args=[], ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_alias.argument_parser.alias.AliasArgumentDecorator object at 0x7fd192604730>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fd19241c940>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fd19241c940>>, mixin_verb=('build',))
+[25.430s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[25.430s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[25.430s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[25.430s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[25.430s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[25.430s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[25.430s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/user/ros2_ws'
+[25.430s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[25.430s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[25.430s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[25.430s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[25.430s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[25.430s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[25.431s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[25.431s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ament_cargo']
+[25.431s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ament_cargo'
+[25.431s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[25.431s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[25.443s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cargo', 'cmake', 'meson', 'python']
+[25.443s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cargo'
+[25.443s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[25.443s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'meson'
+[25.443s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[25.443s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[25.443s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[25.443s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[25.443s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[25.443s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ament_cargo']
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ament_cargo'
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[25.444s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cargo', 'cmake', 'meson', 'python']
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cargo'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'meson'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ignore', 'ignore_ament_install']
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ignore'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ignore_ament_install'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['colcon_pkg']
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'colcon_pkg'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['colcon_meta']
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'colcon_meta'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ament_cargo']
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ament_cargo'
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ros']
+[25.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ros'
+[25.449s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Description' with type 'ros.ament_cmake' and name 'ur_description'
+[25.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[25.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[25.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[25.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extensions ['ignore', 'ignore_ament_install']
+[25.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extension 'ignore'
+[25.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extension 'ignore_ament_install'
+[25.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extensions ['colcon_pkg']
+[25.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extension 'colcon_pkg'
+[25.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extensions ['colcon_meta']
+[25.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extension 'colcon_meta'
+[25.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extensions ['ament_cargo']
+[25.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extension 'ament_cargo'
+[25.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extensions ['ros']
+[25.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/get_object_pose_action_client) by extension 'ros'
+[25.451s] DEBUG:colcon.colcon_core.package_identification:Package 'src/get_object_pose_action_client' with type 'ros.ament_cmake' and name 'get_object_pose_action_client'
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extensions ['ignore', 'ignore_ament_install']
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'ignore'
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'ignore_ament_install'
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extensions ['colcon_pkg']
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'colcon_pkg'
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extensions ['colcon_meta']
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'colcon_meta'
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extensions ['ament_cargo']
+[25.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'ament_cargo'
+[25.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extensions ['ros']
+[25.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'ros'
+[25.453s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit2_scripts' with type 'ros.ament_cmake' and name 'moveit2_scripts'
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'ignore'
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'ignore_ament_install'
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extensions ['colcon_pkg']
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'colcon_pkg'
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extensions ['colcon_meta']
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'colcon_meta'
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extensions ['ament_cargo']
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'ament_cargo'
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extensions ['ros']
+[25.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'ros'
+[25.454s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_moveit_config' with type 'ros.ament_cmake' and name 'my_moveit_config'
+[25.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['ignore', 'ignore_ament_install']
+[25.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'ignore'
+[25.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'ignore_ament_install'
+[25.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['colcon_pkg']
+[25.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'colcon_pkg'
+[25.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['colcon_meta']
+[25.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'colcon_meta'
+[25.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['ament_cargo']
+[25.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'ament_cargo'
+[25.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['ros']
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'ros'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['cargo', 'cmake', 'meson', 'python']
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'cargo'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'cmake'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'meson'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'python'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['python_setup_py']
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'python_setup_py'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extensions ['ignore', 'ignore_ament_install']
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'ignore'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'ignore_ament_install'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extensions ['colcon_pkg']
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'colcon_pkg'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extensions ['colcon_meta']
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'colcon_meta'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extensions ['ament_cargo']
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'ament_cargo'
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extensions ['ros']
+[25.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'ros'
+[25.456s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_85_gripper/robotiq_85_description' with type 'ros.ament_cmake' and name 'robotiq_85_description'
+[25.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extensions ['ignore', 'ignore_ament_install']
+[25.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'ignore'
+[25.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'ignore_ament_install'
+[25.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extensions ['colcon_pkg']
+[25.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'colcon_pkg'
+[25.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extensions ['colcon_meta']
+[25.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'colcon_meta'
+[25.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extensions ['ament_cargo']
+[25.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'ament_cargo'
+[25.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extensions ['ros']
+[25.457s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'ros'
+[25.457s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_85_gripper/robotiq_85_driver' with type 'ros.ament_python' and name 'robotiq_85_driver'
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extensions ['ignore', 'ignore_ament_install']
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'ignore'
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'ignore_ament_install'
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extensions ['colcon_pkg']
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'colcon_pkg'
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extensions ['colcon_meta']
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'colcon_meta'
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extensions ['ament_cargo']
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'ament_cargo'
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extensions ['ros']
+[25.458s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'ros'
+[25.458s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_85_gripper/robotiq_85_gripper' with type 'ros.ament_cmake' and name 'robotiq_85_gripper'
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extensions ['ignore', 'ignore_ament_install']
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'ignore'
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'ignore_ament_install'
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extensions ['colcon_pkg']
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'colcon_pkg'
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extensions ['colcon_meta']
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'colcon_meta'
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extensions ['ament_cargo']
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'ament_cargo'
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extensions ['ros']
+[25.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'ros'
+[25.460s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_85_gripper/robotiq_85_msgs' with type 'ros.ament_cmake' and name 'robotiq_85_msgs'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['ignore', 'ignore_ament_install']
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'ignore'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'ignore_ament_install'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['colcon_pkg']
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'colcon_pkg'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['colcon_meta']
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'colcon_meta'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['ament_cargo']
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'ament_cargo'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['ros']
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'ros'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['cargo', 'cmake', 'meson', 'python']
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'cargo'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'cmake'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'meson'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'python'
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['python_setup_py']
+[25.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'python_setup_py'
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extensions ['ignore', 'ignore_ament_install']
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'ignore'
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'ignore_ament_install'
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extensions ['colcon_pkg']
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'colcon_pkg'
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extensions ['colcon_meta']
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'colcon_meta'
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extensions ['ament_cargo']
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'ament_cargo'
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extensions ['ros']
+[25.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'ros'
+[25.462s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotnik_sensors/robotnik_sensors' with type 'ros.ament_cmake' and name 'robotnik_sensors'
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'ignore'
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'ignore_ament_install'
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extensions ['colcon_pkg']
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'colcon_pkg'
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extensions ['colcon_meta']
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'colcon_meta'
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extensions ['ament_cargo']
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'ament_cargo'
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extensions ['ros']
+[25.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'ros'
+[25.463s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotnik_sensors/robotnik_sensors_gazebo' with type 'ros.ament_cmake' and name 'robotnik_sensors_gazebo'
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extensions ['ignore', 'ignore_ament_install']
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'ignore'
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'ignore_ament_install'
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extensions ['colcon_pkg']
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'colcon_pkg'
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extensions ['colcon_meta']
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'colcon_meta'
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extensions ['ament_cargo']
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'ament_cargo'
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extensions ['ros']
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'ros'
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extensions ['cargo', 'cmake', 'meson', 'python']
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'cargo'
+[25.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'cmake'
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'meson'
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'python'
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extensions ['python_setup_py']
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2) by extension 'python_setup_py'
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extensions ['ignore', 'ignore_ament_install']
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extension 'ignore'
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extension 'ignore_ament_install'
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extensions ['colcon_pkg']
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extension 'colcon_pkg'
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extensions ['colcon_meta']
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extension 'colcon_meta'
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extensions ['ament_cargo']
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extension 'ament_cargo'
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extensions ['ros']
+[25.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_grasping_ros2/simple_grasping) by extension 'ros'
+[25.465s] DEBUG:colcon.colcon_core.package_identification:Package 'src/simple_grasping_ros2/simple_grasping' with type 'ros.ament_cmake' and name 'simple_grasping'
+[25.465s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[25.466s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[25.466s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[25.466s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[25.466s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[25.808s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[25.809s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[25.838s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 19 installed packages in /home/simulations/ros2_sims_ws/install
+[25.851s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 11 installed packages in /home/user/ros2_ws/install
+[25.893s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 506 installed packages in /opt/ros/humble
+[25.896s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[26.003s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'ur_description' is in: /home/simulations/ros2_sims_ws/install/ur_description, /home/user/ros2_ws/install/ur_description
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding ur_description
+
+This may be promoted to an error in a future release of colcon-override-check.
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'lookup_in_workspace' from command line to 'False'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'cargo_args' from command line to 'None'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'clean_build' from command line to 'False'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'cmake_args' from command line to 'None'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'cmake_target' from command line to 'None'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'cmake_clean_cache' from command line to 'False'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'cmake_clean_first' from command line to 'False'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'cmake_force_configure' from command line to 'False'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'meson_args' from command line to '[]'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'ament_cmake_args' from command line to 'None'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'catkin_cmake_args' from command line to 'None'
+[26.025s] Level 5:colcon.colcon_core.verb:set package 'get_object_pose_action_client' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.025s] DEBUG:colcon.colcon_core.verb:Building package 'get_object_pose_action_client' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/get_object_pose_action_client', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/get_object_pose_action_client', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/get_object_pose_action_client', 'symlink_install': False, 'test_result_base': None}
+[26.045s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'lookup_in_workspace' from command line to 'False'
+[26.045s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cargo_args' from command line to 'None'
+[26.045s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'clean_build' from command line to 'False'
+[26.045s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_args' from command line to 'None'
+[26.045s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_target' from command line to 'None'
+[26.046s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.046s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_clean_cache' from command line to 'False'
+[26.046s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_clean_first' from command line to 'False'
+[26.046s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_force_configure' from command line to 'False'
+[26.046s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'meson_args' from command line to '[]'
+[26.046s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'ament_cmake_args' from command line to 'None'
+[26.046s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'catkin_cmake_args' from command line to 'None'
+[26.046s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.046s] DEBUG:colcon.colcon_core.verb:Building package 'moveit2_scripts' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/moveit2_scripts', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/moveit2_scripts', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/moveit2_scripts', 'symlink_install': False, 'test_result_base': None}
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'lookup_in_workspace' from command line to 'False'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'cargo_args' from command line to 'None'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'clean_build' from command line to 'False'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'cmake_args' from command line to 'None'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'cmake_target' from command line to 'None'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'cmake_clean_cache' from command line to 'False'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'cmake_clean_first' from command line to 'False'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'cmake_force_configure' from command line to 'False'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'meson_args' from command line to '[]'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'ament_cmake_args' from command line to 'None'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'catkin_cmake_args' from command line to 'None'
+[26.066s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.067s] DEBUG:colcon.colcon_core.verb:Building package 'robotiq_85_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/robotiq_85_description', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/robotiq_85_description', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_description', 'symlink_install': False, 'test_result_base': None}
+[26.086s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'lookup_in_workspace' from command line to 'False'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'cargo_args' from command line to 'None'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'clean_build' from command line to 'False'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'cmake_args' from command line to 'None'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'cmake_target' from command line to 'None'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'meson_args' from command line to '[]'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[26.087s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.087s] DEBUG:colcon.colcon_core.verb:Building package 'robotiq_85_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/robotiq_85_msgs', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/robotiq_85_msgs', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_msgs', 'symlink_install': False, 'test_result_base': None}
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'lookup_in_workspace' from command line to 'False'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'cargo_args' from command line to 'None'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'clean_build' from command line to 'False'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'cmake_args' from command line to 'None'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'cmake_target' from command line to 'None'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'cmake_clean_cache' from command line to 'False'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'cmake_clean_first' from command line to 'False'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'cmake_force_configure' from command line to 'False'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'meson_args' from command line to '[]'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'ament_cmake_args' from command line to 'None'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'catkin_cmake_args' from command line to 'None'
+[26.107s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.108s] DEBUG:colcon.colcon_core.verb:Building package 'robotnik_sensors' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/robotnik_sensors', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/robotnik_sensors', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/robotnik_sensors/robotnik_sensors', 'symlink_install': False, 'test_result_base': None}
+[26.127s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'lookup_in_workspace' from command line to 'False'
+[26.127s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'cargo_args' from command line to 'None'
+[26.127s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'clean_build' from command line to 'False'
+[26.127s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'cmake_args' from command line to 'None'
+[26.127s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'cmake_target' from command line to 'None'
+[26.127s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.127s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'cmake_clean_cache' from command line to 'False'
+[26.127s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'cmake_clean_first' from command line to 'False'
+[26.128s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'cmake_force_configure' from command line to 'False'
+[26.128s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'meson_args' from command line to '[]'
+[26.128s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'ament_cmake_args' from command line to 'None'
+[26.128s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'catkin_cmake_args' from command line to 'None'
+[26.128s] Level 5:colcon.colcon_core.verb:set package 'simple_grasping' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.128s] DEBUG:colcon.colcon_core.verb:Building package 'simple_grasping' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/simple_grasping', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/simple_grasping', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/simple_grasping_ros2/simple_grasping', 'symlink_install': False, 'test_result_base': None}
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'lookup_in_workspace' from command line to 'False'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cargo_args' from command line to 'None'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'clean_build' from command line to 'False'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_args' from command line to 'None'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target' from command line to 'None'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_cache' from command line to 'False'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_first' from command line to 'False'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_force_configure' from command line to 'False'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'meson_args' from command line to '[]'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'ament_cmake_args' from command line to 'None'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_cmake_args' from command line to 'None'
+[26.148s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.148s] DEBUG:colcon.colcon_core.verb:Building package 'ur_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/ur_description', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/ur_description', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/Universal_Robots_ROS2_Description', 'symlink_install': False, 'test_result_base': None}
+[26.170s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'lookup_in_workspace' from command line to 'False'
+[26.170s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'cargo_args' from command line to 'None'
+[26.170s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'clean_build' from command line to 'False'
+[26.170s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'cmake_args' from command line to 'None'
+[26.170s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'cmake_target' from command line to 'None'
+[26.170s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.170s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'cmake_clean_cache' from command line to 'False'
+[26.170s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'cmake_clean_first' from command line to 'False'
+[26.171s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'cmake_force_configure' from command line to 'False'
+[26.171s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'meson_args' from command line to '[]'
+[26.171s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'ament_cmake_args' from command line to 'None'
+[26.171s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'catkin_cmake_args' from command line to 'None'
+[26.171s] Level 5:colcon.colcon_core.verb:set package 'my_moveit_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.171s] DEBUG:colcon.colcon_core.verb:Building package 'my_moveit_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/my_moveit_config', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/my_moveit_config', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/my_moveit_config', 'symlink_install': False, 'test_result_base': None}
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'lookup_in_workspace' from command line to 'False'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'cargo_args' from command line to 'None'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'clean_build' from command line to 'False'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'cmake_args' from command line to 'None'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'cmake_target' from command line to 'None'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'cmake_clean_first' from command line to 'False'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'cmake_force_configure' from command line to 'False'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'meson_args' from command line to '[]'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'ament_cmake_args' from command line to 'None'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[26.193s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.193s] DEBUG:colcon.colcon_core.verb:Building package 'robotiq_85_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/robotiq_85_driver', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/robotiq_85_driver', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_driver', 'symlink_install': False, 'test_result_base': None}
+[26.213s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'lookup_in_workspace' from command line to 'False'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'cargo_args' from command line to 'None'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'clean_build' from command line to 'False'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'cmake_args' from command line to 'None'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'cmake_target' from command line to 'None'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'meson_args' from command line to '[]'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[26.214s] Level 5:colcon.colcon_core.verb:set package 'robotnik_sensors_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.214s] DEBUG:colcon.colcon_core.verb:Building package 'robotnik_sensors_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/robotnik_sensors_gazebo', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/robotnik_sensors_gazebo', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/robotnik_sensors/robotnik_sensors_gazebo', 'symlink_install': False, 'test_result_base': None}
+[26.233s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'lookup_in_workspace' from command line to 'False'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'cargo_args' from command line to 'None'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'clean_build' from command line to 'False'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'cmake_args' from command line to 'None'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'cmake_target' from command line to 'None'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'cmake_clean_cache' from command line to 'False'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'cmake_clean_first' from command line to 'False'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'cmake_force_configure' from command line to 'False'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'meson_args' from command line to '[]'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'ament_cmake_args' from command line to 'None'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'catkin_cmake_args' from command line to 'None'
+[26.234s] Level 5:colcon.colcon_core.verb:set package 'robotiq_85_gripper' build argument 'catkin_skip_building_tests' from command line to 'False'
+[26.234s] DEBUG:colcon.colcon_core.verb:Building package 'robotiq_85_gripper' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/robotiq_85_gripper', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/robotiq_85_gripper', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_gripper', 'symlink_install': False, 'test_result_base': None}
+[26.247s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[26.261s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[26.261s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_msgs' with build type 'ament_cmake'
+[26.261s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_msgs'
+[26.282s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[26.282s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=83 for '/home/user/ros2_ws/build/robotiq_85_msgs'
+[26.282s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[26.282s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[26.282s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[26.340s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_description' with build type 'ament_cmake'
+[26.340s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_description'
+[26.354s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=15 for '/home/user/ros2_ws/build/robotiq_85_description'
+[26.354s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[26.354s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[26.354s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[26.412s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/robotnik_sensors/robotnik_sensors' with build type 'ament_cmake'
+[26.413s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/robotnik_sensors/robotnik_sensors'
+[26.426s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=227 for '/home/user/ros2_ws/build/robotnik_sensors'
+[26.427s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[26.427s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[26.427s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[26.516s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/Universal_Robots_ROS2_Description' with build type 'ament_cmake'
+[26.516s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/Universal_Robots_ROS2_Description'
+[26.530s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=67 for '/home/user/ros2_ws/build/ur_description'
+[26.530s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[26.530s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[26.530s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[26.588s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/get_object_pose_action_client' with build type 'ament_cmake'
+[26.588s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/get_object_pose_action_client'
+[26.602s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=220 for '/home/user/ros2_ws/build/get_object_pose_action_client'
+[26.602s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[26.602s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[26.602s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[26.660s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/moveit2_scripts' with build type 'ament_cmake'
+[26.660s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/moveit2_scripts'
+[26.674s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=230 for '/home/user/ros2_ws/build/moveit2_scripts'
+[26.674s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[26.674s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[26.674s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[26.732s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/simple_grasping_ros2/simple_grasping' with build type 'ament_cmake'
+[26.732s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/simple_grasping_ros2/simple_grasping'
+[26.746s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=219 for '/home/user/ros2_ws/build/simple_grasping'
+[26.746s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[26.747s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[26.747s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[26.810s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/robotiq_85_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=83 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotiq_85_msgs -- -j8 -l8
+[26.991s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/robotiq_85_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=15 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotiq_85_description -- -j8 -l8
+[26.994s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/robotnik_sensors': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=227 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotnik_sensors -- -j8 -l8
+[26.997s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=67 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/ur_description -- -j8 -l8
+[26.999s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/get_object_pose_action_client': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=220 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/get_object_pose_action_client -- -j8 -l8
+[27.005s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/moveit2_scripts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=230 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/moveit2_scripts -- -j8 -l8
+[27.010s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/simple_grasping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/simple_grasping -- -j8 -l8
+[30.612s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/robotnik_sensors' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=227 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotnik_sensors -- -j8 -l8
+[30.619s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/robotiq_85_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=15 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotiq_85_description -- -j8 -l8
+[30.625s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=67 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/ur_description -- -j8 -l8
+[30.673s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/robotnik_sensors': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=227 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotnik_sensors
+[30.679s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/robotiq_85_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=15 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotiq_85_description
+[30.680s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=67 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/ur_description
+[30.688s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotiq_85_description)
+[30.733s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/robotiq_85_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=15 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotiq_85_description
+[30.760s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description' for CMake module files
+[30.761s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description' for CMake config files
+[30.762s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_85_description', 'cmake_prefix_path')
+[30.784s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/hook/cmake_prefix_path.ps1'
+[30.785s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/hook/cmake_prefix_path.dsv'
+[30.786s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/hook/cmake_prefix_path.sh'
+[30.787s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description/bin'
+[30.788s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description/lib/pkgconfig/robotiq_85_description.pc'
+[30.788s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description/lib/python3.10/site-packages'
+[30.788s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description/bin'
+[30.803s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.ps1'
+[30.804s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.dsv'
+[30.805s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.sh'
+[30.806s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.bash'
+[30.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.zsh'
+[30.809s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotiq_85_description/share/colcon-core/packages/robotiq_85_description)
+[30.812s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotnik_sensors)
+[30.813s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/robotnik_sensors' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=227 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotnik_sensors
+[30.836s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors' for CMake module files
+[30.837s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors' for CMake config files
+[30.837s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotnik_sensors', 'cmake_prefix_path')
+[30.851s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/hook/cmake_prefix_path.ps1'
+[30.852s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/hook/cmake_prefix_path.dsv'
+[30.853s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/hook/cmake_prefix_path.sh'
+[30.854s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors/bin'
+[30.854s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors/lib/pkgconfig/robotnik_sensors.pc'
+[30.855s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors/lib/python3.10/site-packages'
+[30.855s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors/bin'
+[30.879s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/package.ps1'
+[30.880s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/package.dsv'
+[30.880s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/package.sh'
+[30.881s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/package.bash'
+[30.882s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/package.zsh'
+[30.883s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotnik_sensors/share/colcon-core/packages/robotnik_sensors)
+[30.885s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[30.887s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=67 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/ur_description
+[30.901s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description' for CMake module files
+[30.902s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description' for CMake config files
+[30.903s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[30.917s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[30.917s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[30.918s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[30.920s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description/bin'
+[30.920s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description/lib/pkgconfig/ur_description.pc'
+[30.920s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description/lib/python3.10/site-packages'
+[30.920s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description/bin'
+[30.936s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/ur_description/share/ur_description/package.ps1'
+[30.936s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/ur_description/share/ur_description/package.dsv'
+[30.937s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/ur_description/share/ur_description/package.sh'
+[30.938s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/ur_description/share/ur_description/package.bash'
+[30.939s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/ur_description/share/ur_description/package.zsh'
+[30.940s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/ur_description/share/colcon-core/packages/ur_description)
+[30.980s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotiq_85_description)
+[30.997s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description' for CMake module files
+[30.998s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description' for CMake config files
+[30.998s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_85_description', 'cmake_prefix_path')
+[31.022s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/hook/cmake_prefix_path.ps1'
+[31.090s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/hook/cmake_prefix_path.dsv'
+[31.091s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/hook/cmake_prefix_path.sh'
+[31.092s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description/bin'
+[31.092s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description/lib/pkgconfig/robotiq_85_description.pc'
+[31.093s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description/lib/python3.10/site-packages'
+[31.093s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_description/bin'
+[31.107s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.ps1'
+[31.107s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.dsv'
+[31.108s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.sh'
+[31.109s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.bash'
+[31.110s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.zsh'
+[31.174s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotiq_85_description/share/colcon-core/packages/robotiq_85_description)
+[31.175s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=15 for '/home/user/ros2_ws/build/robotiq_85_description'
+[31.197s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotnik_sensors)
+[31.213s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors' for CMake module files
+[31.214s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors' for CMake config files
+[31.214s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotnik_sensors', 'cmake_prefix_path')
+[31.229s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/hook/cmake_prefix_path.ps1'
+[31.230s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/hook/cmake_prefix_path.dsv'
+[31.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/hook/cmake_prefix_path.sh'
+[31.231s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors/bin'
+[31.231s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors/lib/pkgconfig/robotnik_sensors.pc'
+[31.231s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors/lib/python3.10/site-packages'
+[31.231s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors/bin'
+[31.245s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/package.ps1'
+[31.246s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/package.dsv'
+[31.246s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/package.sh'
+[31.247s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/package.bash'
+[31.247s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors/share/robotnik_sensors/package.zsh'
+[31.248s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotnik_sensors/share/colcon-core/packages/robotnik_sensors)
+[31.248s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/robotnik_sensors/robotnik_sensors_gazebo' with build type 'ament_cmake'
+[31.249s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=227 for '/home/user/ros2_ws/build/robotnik_sensors'
+[31.249s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/robotnik_sensors/robotnik_sensors_gazebo'
+[31.270s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=3 for '/home/user/ros2_ws/build/robotnik_sensors_gazebo'
+[31.270s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[31.270s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[31.270s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[31.477s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[31.491s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description' for CMake module files
+[31.491s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description' for CMake config files
+[31.492s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[31.507s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[31.507s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[31.507s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[31.508s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description/bin'
+[31.508s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description/lib/pkgconfig/ur_description.pc'
+[31.508s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description/lib/python3.10/site-packages'
+[31.509s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/ur_description/bin'
+[31.522s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/ur_description/share/ur_description/package.ps1'
+[31.522s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/ur_description/share/ur_description/package.dsv'
+[31.523s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/ur_description/share/ur_description/package.sh'
+[31.523s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/ur_description/share/ur_description/package.bash'
+[31.524s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/ur_description/share/ur_description/package.zsh'
+[31.524s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/ur_description/share/colcon-core/packages/ur_description)
+[31.524s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=67 for '/home/user/ros2_ws/build/ur_description'
+[31.525s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/my_moveit_config' with build type 'ament_cmake'
+[31.525s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/my_moveit_config'
+[31.539s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=87 for '/home/user/ros2_ws/build/my_moveit_config'
+[31.539s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[31.539s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[31.539s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[31.597s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/get_object_pose_action_client' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=220 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/get_object_pose_action_client -- -j8 -l8
+[31.602s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/robotnik_sensors_gazebo': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=3 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotnik_sensors_gazebo -- -j8 -l8
+[31.606s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/my_moveit_config': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/my_moveit_config -- -j8 -l8
+[31.648s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/get_object_pose_action_client': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=220 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/get_object_pose_action_client
+[31.652s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/robotnik_sensors_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=3 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotnik_sensors_gazebo -- -j8 -l8
+[31.657s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/my_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/my_moveit_config -- -j8 -l8
+[31.660s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/robotiq_85_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=83 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotiq_85_msgs -- -j8 -l8
+[31.689s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/robotnik_sensors_gazebo': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=3 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotnik_sensors_gazebo
+[31.695s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/my_moveit_config': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/my_moveit_config
+[31.758s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_moveit_config)
+[31.763s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/my_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/my_moveit_config
+[31.775s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config' for CMake module files
+[31.776s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config' for CMake config files
+[31.776s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_moveit_config', 'cmake_prefix_path')
+[31.790s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/hook/cmake_prefix_path.ps1'
+[31.879s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/hook/cmake_prefix_path.dsv'
+[31.879s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/hook/cmake_prefix_path.sh'
+[31.880s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config/bin'
+[31.880s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config/lib/pkgconfig/my_moveit_config.pc'
+[31.881s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config/lib/python3.10/site-packages'
+[31.881s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config/bin'
+[31.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/package.ps1'
+[32.061s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/package.dsv'
+[32.192s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/package.sh'
+[32.193s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/package.bash'
+[32.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/package.zsh'
+[32.195s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/my_moveit_config/share/colcon-core/packages/my_moveit_config)
+[32.196s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotnik_sensors_gazebo)
+[32.197s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/robotnik_sensors_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=3 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotnik_sensors_gazebo
+[32.215s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo' for CMake module files
+[32.215s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo' for CMake config files
+[32.215s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotnik_sensors_gazebo', 'cmake_prefix_path')
+[32.232s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/hook/cmake_prefix_path.ps1'
+[32.232s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/hook/cmake_prefix_path.dsv'
+[32.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/hook/cmake_prefix_path.sh'
+[32.234s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo/bin'
+[32.234s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo/lib/pkgconfig/robotnik_sensors_gazebo.pc'
+[32.234s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo/lib/python3.10/site-packages'
+[32.234s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo/bin'
+[32.252s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/package.ps1'
+[32.253s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/package.dsv'
+[32.253s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/package.sh'
+[32.254s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/package.bash'
+[32.254s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/package.zsh'
+[32.255s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/colcon-core/packages/robotnik_sensors_gazebo)
+[32.256s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(get_object_pose_action_client)
+[32.257s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/get_object_pose_action_client' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=220 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/get_object_pose_action_client
+[32.270s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client' for CMake module files
+[32.271s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client' for CMake config files
+[32.271s] Level 1:colcon.colcon_core.shell:create_environment_hook('get_object_pose_action_client', 'cmake_prefix_path')
+[32.285s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/hook/cmake_prefix_path.ps1'
+[32.285s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/hook/cmake_prefix_path.dsv'
+[32.286s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/hook/cmake_prefix_path.sh'
+[32.286s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client/lib'
+[32.287s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client/bin'
+[32.287s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client/lib/pkgconfig/get_object_pose_action_client.pc'
+[32.287s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client/lib/python3.10/site-packages'
+[32.287s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client/bin'
+[32.303s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.ps1'
+[32.303s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.dsv'
+[32.304s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.sh'
+[32.305s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.bash'
+[32.305s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.zsh'
+[32.305s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/get_object_pose_action_client/share/colcon-core/packages/get_object_pose_action_client)
+[32.309s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/robotiq_85_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=83 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotiq_85_msgs
+[32.345s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_moveit_config)
+[32.367s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config' for CMake module files
+[32.368s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config' for CMake config files
+[32.368s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_moveit_config', 'cmake_prefix_path')
+[32.389s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/hook/cmake_prefix_path.ps1'
+[32.390s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/hook/cmake_prefix_path.dsv'
+[32.390s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/hook/cmake_prefix_path.sh'
+[32.391s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config/bin'
+[32.392s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config/lib/pkgconfig/my_moveit_config.pc'
+[32.392s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config/lib/python3.10/site-packages'
+[32.392s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/my_moveit_config/bin'
+[32.406s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/package.ps1'
+[32.407s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/package.dsv'
+[32.408s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/package.sh'
+[32.408s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/package.bash'
+[32.409s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/my_moveit_config/share/my_moveit_config/package.zsh'
+[32.410s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/my_moveit_config/share/colcon-core/packages/my_moveit_config)
+[32.410s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=87 for '/home/user/ros2_ws/build/my_moveit_config'
+[32.424s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotnik_sensors_gazebo)
+[32.437s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo' for CMake module files
+[32.438s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo' for CMake config files
+[32.438s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotnik_sensors_gazebo', 'cmake_prefix_path')
+[32.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/hook/cmake_prefix_path.ps1'
+[32.451s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/hook/cmake_prefix_path.dsv'
+[32.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/hook/cmake_prefix_path.sh'
+[32.452s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo/bin'
+[32.453s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo/lib/pkgconfig/robotnik_sensors_gazebo.pc'
+[32.453s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo/lib/python3.10/site-packages'
+[32.453s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotnik_sensors_gazebo/bin'
+[32.466s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/package.ps1'
+[32.467s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/package.dsv'
+[32.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/package.sh'
+[32.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/package.bash'
+[32.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/robotnik_sensors_gazebo/package.zsh'
+[32.468s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotnik_sensors_gazebo/share/colcon-core/packages/robotnik_sensors_gazebo)
+[32.469s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotiq_85_msgs)
+[32.470s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=3 for '/home/user/ros2_ws/build/robotnik_sensors_gazebo'
+[32.471s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/robotiq_85_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=83 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotiq_85_msgs
+[32.484s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs' for CMake module files
+[32.484s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs' for CMake config files
+[32.485s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_85_msgs', 'cmake_prefix_path')
+[32.499s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/cmake_prefix_path.ps1'
+[32.500s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/cmake_prefix_path.dsv'
+[32.501s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/cmake_prefix_path.sh'
+[32.502s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs/lib'
+[32.502s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_85_msgs', 'ld_library_path_lib')
+[32.515s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/ld_library_path_lib.ps1'
+[32.516s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/ld_library_path_lib.dsv'
+[32.517s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/ld_library_path_lib.sh'
+[32.518s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs/bin'
+[32.518s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs/lib/pkgconfig/robotiq_85_msgs.pc'
+[32.518s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs/lib/python3.10/site-packages'
+[32.518s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs/bin'
+[32.531s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/package.ps1'
+[32.532s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/package.dsv'
+[32.533s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/package.sh'
+[32.534s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/package.bash'
+[32.535s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/package.zsh'
+[32.536s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotiq_85_msgs/share/colcon-core/packages/robotiq_85_msgs)
+[32.552s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(get_object_pose_action_client)
+[32.569s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client' for CMake module files
+[32.570s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client' for CMake config files
+[32.570s] Level 1:colcon.colcon_core.shell:create_environment_hook('get_object_pose_action_client', 'cmake_prefix_path')
+[32.586s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/hook/cmake_prefix_path.ps1'
+[32.586s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/hook/cmake_prefix_path.dsv'
+[32.587s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/hook/cmake_prefix_path.sh'
+[32.588s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client/lib'
+[32.588s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client/bin'
+[32.588s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client/lib/pkgconfig/get_object_pose_action_client.pc'
+[32.589s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client/lib/python3.10/site-packages'
+[32.589s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/get_object_pose_action_client/bin'
+[32.603s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.ps1'
+[32.604s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.dsv'
+[32.605s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.sh'
+[32.606s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.bash'
+[32.607s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.zsh'
+[32.608s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/get_object_pose_action_client/share/colcon-core/packages/get_object_pose_action_client)
+[32.609s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=220 for '/home/user/ros2_ws/build/get_object_pose_action_client'
+[32.684s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotiq_85_msgs)
+[32.697s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs' for CMake module files
+[32.697s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs' for CMake config files
+[32.698s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_85_msgs', 'cmake_prefix_path')
+[32.711s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/cmake_prefix_path.ps1'
+[32.798s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/cmake_prefix_path.dsv'
+[32.799s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/cmake_prefix_path.sh'
+[32.800s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs/lib'
+[32.800s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_85_msgs', 'ld_library_path_lib')
+[32.814s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/ld_library_path_lib.ps1'
+[32.918s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/ld_library_path_lib.dsv'
+[32.919s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/hook/ld_library_path_lib.sh'
+[32.920s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs/bin'
+[32.920s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs/lib/pkgconfig/robotiq_85_msgs.pc'
+[32.920s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs/lib/python3.10/site-packages'
+[32.921s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_msgs/bin'
+[32.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/package.ps1'
+[32.934s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/package.dsv'
+[32.935s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/package.sh'
+[32.936s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/package.bash'
+[32.937s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_msgs/share/robotiq_85_msgs/package.zsh'
+[32.938s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotiq_85_msgs/share/colcon-core/packages/robotiq_85_msgs)
+[32.939s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_driver' with build type 'ament_python'
+[32.939s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=83 for '/home/user/ros2_ws/build/robotiq_85_msgs'
+[32.939s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_85_driver', 'ament_prefix_path')
+[32.953s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/hook/ament_prefix_path.ps1'
+[32.954s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/hook/ament_prefix_path.dsv'
+[32.955s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/hook/ament_prefix_path.sh'
+[32.968s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=75 for '/home/user/ros2_ws/build/robotiq_85_driver'
+[32.968s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[32.968s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[32.969s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[33.340s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_driver'
+[33.352s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=75 for '/home/user/ros2_ws/build/robotiq_85_driver'
+[33.353s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[33.353s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[33.353s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[33.632s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/moveit2_scripts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=230 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/moveit2_scripts -- -j8 -l8
+[33.717s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/moveit2_scripts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=230 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/moveit2_scripts
+[33.731s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit2_scripts)
+[33.731s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/moveit2_scripts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=230 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/moveit2_scripts
+[33.745s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts' for CMake module files
+[33.746s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts' for CMake config files
+[33.746s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit2_scripts', 'cmake_prefix_path')
+[33.759s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.ps1'
+[33.760s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.dsv'
+[33.761s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.sh'
+[33.762s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib'
+[33.762s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/bin'
+[33.762s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib/pkgconfig/moveit2_scripts.pc'
+[33.762s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib/python3.10/site-packages'
+[33.763s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/bin'
+[33.776s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.ps1'
+[33.776s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.dsv'
+[33.777s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.sh'
+[33.778s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.bash'
+[33.779s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.zsh'
+[33.780s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/moveit2_scripts/share/colcon-core/packages/moveit2_scripts)
+[33.874s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit2_scripts)
+[33.894s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts' for CMake module files
+[33.895s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts' for CMake config files
+[33.895s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit2_scripts', 'cmake_prefix_path')
+[33.915s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.ps1'
+[33.915s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.dsv'
+[33.916s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.sh'
+[33.918s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib'
+[33.918s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/bin'
+[33.918s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib/pkgconfig/moveit2_scripts.pc'
+[33.918s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib/python3.10/site-packages'
+[33.918s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/bin'
+[33.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.ps1'
+[33.932s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.dsv'
+[33.933s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.sh'
+[33.934s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.bash'
+[33.935s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.zsh'
+[33.936s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/moveit2_scripts/share/colcon-core/packages/moveit2_scripts)
+[33.937s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=230 for '/home/user/ros2_ws/build/moveit2_scripts'
+[35.154s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/simple_grasping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=219 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/simple_grasping -- -j8 -l8
+[35.237s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/simple_grasping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=219 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/simple_grasping
+[35.250s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(simple_grasping)
+[35.251s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/simple_grasping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=219 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/simple_grasping
+[35.264s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping' for CMake module files
+[35.265s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping' for CMake config files
+[35.265s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_grasping', 'cmake_prefix_path')
+[35.278s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/cmake_prefix_path.ps1'
+[35.279s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/cmake_prefix_path.dsv'
+[35.280s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/cmake_prefix_path.sh'
+[35.281s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping/lib'
+[35.281s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_grasping', 'ld_library_path_lib')
+[35.294s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/ld_library_path_lib.ps1'
+[35.295s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/ld_library_path_lib.dsv'
+[35.296s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/ld_library_path_lib.sh'
+[35.297s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping/bin'
+[35.297s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping/lib/pkgconfig/simple_grasping.pc'
+[35.297s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping/lib/python3.10/site-packages'
+[35.297s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping/bin'
+[35.310s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.ps1'
+[35.311s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.dsv'
+[35.312s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.sh'
+[35.313s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.bash'
+[35.313s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.zsh'
+[35.314s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/simple_grasping/share/colcon-core/packages/simple_grasping)
+[35.407s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(simple_grasping)
+[35.421s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping' for CMake module files
+[35.421s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping' for CMake config files
+[35.421s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_grasping', 'cmake_prefix_path')
+[35.435s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/cmake_prefix_path.ps1'
+[35.435s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/cmake_prefix_path.dsv'
+[35.436s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/cmake_prefix_path.sh'
+[35.437s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping/lib'
+[35.437s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_grasping', 'ld_library_path_lib')
+[35.450s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/ld_library_path_lib.ps1'
+[35.450s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/ld_library_path_lib.dsv'
+[35.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/hook/ld_library_path_lib.sh'
+[35.452s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping/bin'
+[35.452s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping/lib/pkgconfig/simple_grasping.pc'
+[35.452s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping/lib/python3.10/site-packages'
+[35.452s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/simple_grasping/bin'
+[35.465s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.ps1'
+[35.466s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.dsv'
+[35.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.sh'
+[35.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.bash'
+[35.469s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.zsh'
+[35.470s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/simple_grasping/share/colcon-core/packages/simple_grasping)
+[35.471s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=219 for '/home/user/ros2_ws/build/simple_grasping'
+[36.376s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_driver': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client LD_LIBRARY_PATH=/home/user/ros2_ws/install/robotiq_85_msgs/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs/lib:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin/lib:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers/lib:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control/lib:/home/user/ros2_ws/install/simple_grasping/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/user/ros2_ws/build/robotiq_85_driver/prefix_override:/home/user/ros2_ws/install/robotiq_85_driver/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py egg_info --egg-base ../../../build/robotiq_85_driver build --build-base /home/user/ros2_ws/build/robotiq_85_driver/build install --record /home/user/ros2_ws/build/robotiq_85_driver/install.log --install-scripts $base/lib/robotiq_85_driver --single-version-externally-managed
+[36.699s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_driver' returned '0': CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client LD_LIBRARY_PATH=/home/user/ros2_ws/install/robotiq_85_msgs/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs/lib:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin/lib:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers/lib:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control/lib:/home/user/ros2_ws/install/simple_grasping/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/user/ros2_ws/build/robotiq_85_driver/prefix_override:/home/user/ros2_ws/install/robotiq_85_driver/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py egg_info --egg-base ../../../build/robotiq_85_driver build --build-base /home/user/ros2_ws/build/robotiq_85_driver/build install --record /home/user/ros2_ws/build/robotiq_85_driver/install.log --install-scripts $base/lib/robotiq_85_driver --single-version-externally-managed
+[36.712s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_driver' for CMake module files
+[36.713s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_driver' for CMake config files
+[36.713s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_driver/lib'
+[36.713s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_driver/bin'
+[36.713s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_driver/lib/pkgconfig/robotiq_85_driver.pc'
+[36.714s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_driver/lib/python3.10/site-packages'
+[36.714s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_85_driver', 'pythonpath')
+[36.728s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/hook/pythonpath.ps1'
+[36.728s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/hook/pythonpath.dsv'
+[36.730s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/hook/pythonpath.sh'
+[36.731s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_driver/bin'
+[36.731s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotiq_85_driver)
+[36.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/package.ps1'
+[36.744s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/package.dsv'
+[36.745s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/package.sh'
+[36.746s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/package.bash'
+[36.747s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_driver/share/robotiq_85_driver/package.zsh'
+[36.748s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotiq_85_driver/share/colcon-core/packages/robotiq_85_driver)
+[36.749s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_gripper' with build type 'ament_cmake'
+[36.749s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=75 for '/home/user/ros2_ws/build/robotiq_85_driver'
+[36.750s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/robotiq_85_gripper/robotiq_85_gripper'
+[36.764s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=8 for '/home/user/ros2_ws/build/robotiq_85_gripper'
+[36.764s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[36.764s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[36.764s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[36.839s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/robotiq_85_gripper': AMENT_PREFIX_PATH=/home/user/ros2_ws/install/robotiq_85_driver:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/opt/ros/humble CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble LD_LIBRARY_PATH=/home/user/ros2_ws/install/robotiq_85_msgs/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs/lib:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin/lib:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers/lib:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control/lib:/home/user/ros2_ws/install/simple_grasping/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/user/ros2_ws/install/robotiq_85_driver/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2test/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/robotiq_85_driver/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/robotiq_85_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotiq_85_gripper -- -j8 -l8
+[36.877s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/robotiq_85_gripper' returned '0': AMENT_PREFIX_PATH=/home/user/ros2_ws/install/robotiq_85_driver:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/opt/ros/humble CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble LD_LIBRARY_PATH=/home/user/ros2_ws/install/robotiq_85_msgs/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs/lib:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin/lib:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers/lib:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control/lib:/home/user/ros2_ws/install/simple_grasping/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/user/ros2_ws/install/robotiq_85_driver/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2test/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/robotiq_85_driver/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/robotiq_85_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotiq_85_gripper -- -j8 -l8
+[36.908s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/robotiq_85_gripper': AMENT_PREFIX_PATH=/home/user/ros2_ws/install/robotiq_85_driver:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/opt/ros/humble CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble LD_LIBRARY_PATH=/home/user/ros2_ws/install/robotiq_85_msgs/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs/lib:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin/lib:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers/lib:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control/lib:/home/user/ros2_ws/install/simple_grasping/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/user/ros2_ws/install/robotiq_85_driver/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2test/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/robotiq_85_driver/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/robotiq_85_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotiq_85_gripper
+[36.918s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotiq_85_gripper)
+[36.918s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/robotiq_85_gripper' returned '0': AMENT_PREFIX_PATH=/home/user/ros2_ws/install/robotiq_85_driver:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/opt/ros/humble CMAKE_PREFIX_PATH=/home/user/ros2_ws/install/robotiq_85_msgs:/home/user/ros2_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/ur_simulation_gazebo:/home/simulations/ros2_sims_ws/install/ur3e_moveit_config:/home/simulations/ros2_sims_ws/install/test_moveit_config:/home/simulations/ros2_sims_ws/install/ur_description:/home/simulations/ros2_sims_ws/install/the_construct_office_gazebo:/home/simulations/ros2_sims_ws/install/ros_testing:/home/simulations/ros2_sims_ws/install/robotnik_sensors_gazebo:/home/simulations/ros2_sims_ws/install/robotnik_sensors:/home/simulations/ros2_sims_ws/install/robotiq_85_gripper:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs:/home/simulations/ros2_sims_ws/install/robotiq_85_description:/home/simulations/ros2_sims_ws/install/rg2_gripper_description:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin_ros:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control_demos:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control:/home/user/ros2_ws/install/my_moveit_config:/home/user/ros2_ws/install/ur_description:/home/user/ros2_ws/install/simple_grasping:/home/user/ros2_ws/install/robotnik_sensors_gazebo:/home/user/ros2_ws/install/robotnik_sensors:/home/user/ros2_ws/install/robotiq_85_gripper:/home/user/ros2_ws/install/moveit2_scripts:/home/user/ros2_ws/install/get_object_pose_action_client:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble LD_LIBRARY_PATH=/home/user/ros2_ws/install/robotiq_85_msgs/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs/lib:/home/simulations/ros2_sims_ws/install/gazebo_grasp_plugin/lib:/home/simulations/ros2_sims_ws/install/gazebo_version_helpers/lib:/home/simulations/ros2_sims_ws/install/gazebo_ros2_control/lib:/home/user/ros2_ws/install/simple_grasping/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/user/ros2_ws/install/robotiq_85_driver/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/ros2test/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/robotiq_85_driver/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/robotiq_85_msgs/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/robotiq_85_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotiq_85_gripper
+[36.932s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper' for CMake module files
+[36.932s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper' for CMake config files
+[36.933s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_85_gripper', 'cmake_prefix_path')
+[36.945s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/hook/cmake_prefix_path.ps1'
+[36.946s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/hook/cmake_prefix_path.dsv'
+[36.947s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/hook/cmake_prefix_path.sh'
+[36.948s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper/bin'
+[36.948s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper/lib/pkgconfig/robotiq_85_gripper.pc'
+[36.948s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper/lib/python3.10/site-packages'
+[36.948s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper/bin'
+[36.962s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/package.ps1'
+[36.963s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/package.dsv'
+[36.964s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/package.sh'
+[36.965s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/package.bash'
+[36.966s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/package.zsh'
+[36.967s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotiq_85_gripper/share/colcon-core/packages/robotiq_85_gripper)
+[37.013s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotiq_85_gripper)
+[37.028s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper' for CMake module files
+[37.029s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper' for CMake config files
+[37.029s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotiq_85_gripper', 'cmake_prefix_path')
+[37.042s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/hook/cmake_prefix_path.ps1'
+[37.045s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/hook/cmake_prefix_path.dsv'
+[37.047s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/hook/cmake_prefix_path.sh'
+[37.049s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper/bin'
+[37.049s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper/lib/pkgconfig/robotiq_85_gripper.pc'
+[37.050s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper/lib/python3.10/site-packages'
+[37.050s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/robotiq_85_gripper/bin'
+[37.063s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/package.ps1'
+[37.066s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/package.dsv'
+[37.067s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/package.sh'
+[37.069s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/package.bash'
+[37.072s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/robotiq_85_gripper/share/robotiq_85_gripper/package.zsh'
+[37.074s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/robotiq_85_gripper/share/colcon-core/packages/robotiq_85_gripper)
+[37.076s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[37.076s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=8 for '/home/user/ros2_ws/build/robotiq_85_gripper'
+[37.076s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[37.077s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[37.077s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[37.956s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[37.956s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[37.956s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[37.957s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[37.960s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[37.961s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[37.975s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.ps1'
+[37.976s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/ros2_ws/install/_local_setup_util_ps1.py'
+[37.977s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.ps1'
+[37.993s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.sh'
+[37.994s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/ros2_ws/install/_local_setup_util_sh.py'
+[37.995s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.sh'
+[38.009s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.bash'
+[38.010s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.bash'
+[38.025s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.zsh'
+[38.026s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.zsh'
+[38.042s] INFO:colcon.colcon_core.shell:Creating '/home/user/ros2_ws/install/spawn_shell.bash'

@@ -1,0 +1,46 @@
+[0.208s] Invoking command in '/home/user/ros2_ws/build/simple_grasping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/simple_grasping -- -j8 -l8
+[0.391s] [ 10%] Built target grasp_planner_node
+[0.426s] [ 21%] Built target basic_grasping_perception_node
+[0.595s] [ 31%] Built target gtest
+[0.595s] [ 42%] Built target gtest_main
+[1.897s] [ 68%] Built target simple_grasping
+[1.954s] [ 78%] Built target grasp_planner
+[1.955s] [ 89%] Built target simple_grasping_test_shape_extraction
+[1.976s] [100%] Built target basic_grasping_perception
+[2.303s] Invoked command in '/home/user/ros2_ws/build/simple_grasping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=31 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/simple_grasping -- -j8 -l8
+[2.759s] Invoking command in '/home/user/ros2_ws/build/simple_grasping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=31 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/simple_grasping
+[2.777s] -- Install configuration: ""
+[2.778s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/lib/simple_grasping/basic_grasping_perception_node
+[2.778s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/lib/simple_grasping/grasp_planner_node
+[2.779s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/include
+[2.779s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/include/simple_grasping
+[2.779s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/include/simple_grasping/shape_extraction.h
+[2.779s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/include/simple_grasping/object_support_segmentation.h
+[2.780s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/include/simple_grasping/shape_grasp_planner.h
+[2.780s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/include/simple_grasping/cloud_tools.h
+[2.780s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/lib/simple_grasping/do_perception.py
+[2.780s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/lib/libsimple_grasping.so
+[2.780s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/lib/libbasic_grasping_perception.so
+[2.780s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/lib/libgrasp_planner.so
+[2.781s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/library_path.sh
+[2.781s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/library_path.dsv
+[2.781s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/ament_index/resource_index/package_run_dependencies/simple_grasping
+[2.781s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/ament_index/resource_index/parent_prefix_path/simple_grasping
+[2.782s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/ament_prefix_path.sh
+[2.782s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/ament_prefix_path.dsv
+[2.783s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/path.sh
+[2.783s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/path.dsv
+[2.784s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/local_setup.bash
+[2.784s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/local_setup.sh
+[2.785s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/local_setup.zsh
+[2.786s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/local_setup.dsv
+[2.786s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.dsv
+[2.787s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/ament_index/resource_index/packages/simple_grasping
+[2.787s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/ament_index/resource_index/rclcpp_components/simple_grasping
+[2.787s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.788s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/cmake/ament_cmake_export_libraries-extras.cmake
+[2.788s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.789s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/cmake/simple_graspingConfig.cmake
+[2.789s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/cmake/simple_graspingConfig-version.cmake
+[2.789s] -- Up-to-date: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.xml
+[2.790s] Invoked command in '/home/user/ros2_ws/build/simple_grasping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=31 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/simple_grasping

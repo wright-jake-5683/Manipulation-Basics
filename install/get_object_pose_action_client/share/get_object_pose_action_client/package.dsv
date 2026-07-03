@@ -1,0 +1,10 @@
+source;ros_domain_id.txt
+source;share/get_object_pose_action_client/hook/cmake_prefix_path.ps1
+source;share/get_object_pose_action_client/hook/cmake_prefix_path.dsv
+source;share/get_object_pose_action_client/hook/cmake_prefix_path.sh
+source;share/get_object_pose_action_client/local_setup.bash
+source;share/get_object_pose_action_client/local_setup.dsv
+source;share/get_object_pose_action_client/local_setup.ps1
+source;share/get_object_pose_action_client/local_setup.sh
+source;share/get_object_pose_action_client/local_setup.spawn_bash_shell
+source;share/get_object_pose_action_client/local_setup.zsh

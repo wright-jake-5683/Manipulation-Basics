@@ -1,0 +1,48 @@
+[0.226s] Invoking command in '/home/user/ros2_ws/build/moveit2_scripts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=40 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/moveit2_scripts -- -j8 -l8
+[8.453s] [ 22%] Built target goal_pose_trajectory
+[8.454s] [ 22%] Built target joint_space_trajectory
+[8.454s] [ 44%] Built target approach_retreat_trajectory
+[8.454s] [ 44%] Built target cartesian_trajectory
+[8.454s] [ 61%] Built target execute_joint_space_trajectory
+[8.454s] [ 66%] Built target gripper_control
+[8.454s] [ 77%] Built target kinematics_plugin_trajectory
+[8.454s] [ 88%] Built target draw_x_cartesian_trajectory
+[8.485s] [100%] Built target pick_and_place_trajectory
+[8.494s] Invoked command in '/home/user/ros2_ws/build/moveit2_scripts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=40 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/moveit2_scripts -- -j8 -l8
+[8.568s] Invoking command in '/home/user/ros2_ws/build/moveit2_scripts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=40 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/moveit2_scripts
+[8.576s] -- Install configuration: ""
+[8.576s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/joint_space_trajectory
+[8.576s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/goal_pose_trajectory
+[8.576s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/execute_joint_space_trajectory
+[8.577s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/gripper_control
+[8.577s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/approach_retreat_trajectory
+[8.577s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/cartesian_trajectory
+[8.577s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/draw_x_cartesian_trajectory
+[8.578s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/kinematics_plugin_trajectory
+[8.578s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/pick_and_place_trajectory
+[8.578s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch
+[8.578s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/pick_and_place_trajectory.launch.py
+[8.578s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/joint_space_trajectory.launch.py
+[8.578s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/execute_joint_space_trajectory.launch.py
+[8.579s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/kinematics_plugin_trajectory.launch.py
+[8.579s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/goal_pose_trajectory.launch.py
+[8.579s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/approach_retreat_trajectory.launch.py
+[8.579s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/cartesian_trajectory.launch.py
+[8.580s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/gripper_control.launch.py
+[8.580s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/draw_x_cartesian_trajectory.launch.py
+[8.580s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/ament_index/resource_index/package_run_dependencies/moveit2_scripts
+[8.580s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/ament_index/resource_index/parent_prefix_path/moveit2_scripts
+[8.580s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/environment/ament_prefix_path.sh
+[8.580s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/environment/ament_prefix_path.dsv
+[8.580s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/environment/path.sh
+[8.581s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/environment/path.dsv
+[8.581s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/local_setup.bash
+[8.581s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/local_setup.sh
+[8.581s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/local_setup.zsh
+[8.582s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/local_setup.dsv
+[8.582s] -- Installing: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.dsv
+[8.582s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/ament_index/resource_index/packages/moveit2_scripts
+[8.582s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/cmake/moveit2_scriptsConfig.cmake
+[8.583s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/cmake/moveit2_scriptsConfig-version.cmake
+[8.583s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.xml
+[8.583s] Invoked command in '/home/user/ros2_ws/build/moveit2_scripts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=40 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/moveit2_scripts

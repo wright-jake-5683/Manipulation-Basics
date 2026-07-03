@@ -1,0 +1,216 @@
+[0.186s] Invoking command in '/home/user/ros2_ws/build/simple_grasping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/simple_grasping_ros2/simple_grasping -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/simple_grasping
+[5.191s] -- The C compiler identification is GNU 11.3.0
+[5.277s] -- The CXX compiler identification is GNU 11.3.0
+[5.287s] -- Detecting C compiler ABI info
+[5.529s] -- Detecting C compiler ABI info - done
+[5.539s] -- Check for working C compiler: /usr/bin/cc - skipped
+[5.540s] -- Detecting C compile features
+[5.541s] -- Detecting C compile features - done
+[5.545s] -- Detecting CXX compiler ABI info
+[5.649s] -- Detecting CXX compiler ABI info - done
+[5.658s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.659s] -- Detecting CXX compile features
+[5.659s] -- Detecting CXX compile features - done
+[6.324s] -- Checking for module 'eigen3'
+[6.595s] --   Found eigen3, version 3.4.0
+[6.630s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[6.630s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[6.703s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[6.920s] -- Checking for module 'flann'
+[7.188s] --   Found flann, version 1.9.1
+[7.419s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[7.419s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[8.279s] -- Looking for pthread.h
+[8.493s] -- Looking for pthread.h - found
+[8.493s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[8.581s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[8.583s] -- Found Threads: TRUE  
+[8.588s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+[9.471s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[11.948s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+[11.948s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[12.160s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[12.362s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[12.471s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") 
+[14.032s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[14.882s] -- Found X11: /usr/include   
+[14.882s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[14.975s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[14.975s] -- Looking for gethostbyname
+[15.063s] -- Looking for gethostbyname - found
+[15.063s] -- Looking for connect
+[15.156s] -- Looking for connect - found
+[15.157s] -- Looking for remove
+[15.251s] -- Looking for remove - found
+[15.251s] -- Looking for shmat
+[15.342s] -- Looking for shmat - found
+[15.342s] -- Looking for IceConnectionNumber in ICE
+[15.432s] -- Looking for IceConnectionNumber in ICE - found
+[15.544s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") 
+[15.549s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+[15.915s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") 
+[16.011s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") 
+[18.245s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+[18.501s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  
+[18.507s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") 
+[18.681s] -- Found utf8cpp: /usr/include/utf8cpp  
+[20.133s] -- Checking for module 'libusb-1.0'
+[20.152s] --   Found libusb-1.0, version 1.0.25
+[20.193s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[20.503s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[20.503s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[20.775s] -- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[20.775s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[20.775s] [0m** WARNING ** io features related to pcap will be disabled[0m
+[20.983s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[20.989s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[20.997s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[21.222s] -- Found Qhull version 8.0.2
+[21.436s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[21.632s] -- looking for PCL_COMMON
+[21.634s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[21.634s] -- looking for PCL_KDTREE
+[21.635s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[21.635s] -- looking for PCL_OCTREE
+[21.637s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[21.637s] -- looking for PCL_SEARCH
+[21.638s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[21.638s] -- looking for PCL_SAMPLE_CONSENSUS
+[21.640s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[21.640s] -- looking for PCL_FILTERS
+[21.641s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[21.642s] -- looking for PCL_2D
+[21.642s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[21.642s] -- looking for PCL_GEOMETRY
+[21.643s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[21.643s] -- looking for PCL_IO
+[21.644s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[21.644s] -- looking for PCL_FEATURES
+[21.645s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[21.646s] -- looking for PCL_ML
+[21.646s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[21.646s] -- looking for PCL_SEGMENTATION
+[21.647s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[21.648s] -- looking for PCL_VISUALIZATION
+[21.648s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[21.649s] -- looking for PCL_SURFACE
+[21.649s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[21.650s] -- looking for PCL_REGISTRATION
+[21.651s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[21.651s] -- looking for PCL_KEYPOINTS
+[21.652s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[21.652s] -- looking for PCL_TRACKING
+[21.653s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[21.653s] -- looking for PCL_RECOGNITION
+[21.654s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[21.654s] -- looking for PCL_STEREO
+[21.655s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[21.655s] -- looking for PCL_APPS
+[21.656s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[21.657s] -- looking for PCL_IN_HAND_SCANNER
+[21.657s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[21.657s] -- looking for PCL_MODELER
+[21.657s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[21.657s] -- looking for PCL_POINT_CLOUD_EDITOR
+[21.659s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[21.659s] -- looking for PCL_OUTOFCORE
+[21.660s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[21.660s] -- looking for PCL_PEOPLE
+[21.661s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[21.662s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  
+[21.686s] -- Found ament_cmake: 1.3.4 (/opt/ros/humble/share/ament_cmake/cmake)
+[21.946s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.6") found components: Interpreter 
+[22.132s] -- Found geometry_msgs: 4.2.3 (/opt/ros/humble/share/geometry_msgs/cmake)
+[22.228s] -- Found rosidl_generator_c: 3.1.4 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[22.246s] -- Found rosidl_adapter: 3.1.4 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[22.266s] -- Found rosidl_generator_cpp: 3.1.4 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[22.298s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[22.341s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[22.522s] -- Found grasping_msgs: 0.4.0 (/opt/ros/humble/share/grasping_msgs/cmake)
+[24.353s] -- Found pcl_conversions: 2.4.0 (/opt/ros/humble/share/pcl_conversions/cmake)
+[24.511s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[24.520s] -- Found rmw_fastrtps_cpp: 6.2.2 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[24.709s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[24.771s] -- Found FastRTPS: /opt/ros/humble/include  
+[24.870s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[25.307s] -- Found pcl_ros: 2.4.0 (/opt/ros/humble/share/pcl_ros/cmake)
+[25.578s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[25.580s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[25.580s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[26.499s] -- Found ament_cmake_gtest: 1.3.4 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[26.703s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[26.843s] -- Found ament_cmake_cpplint: 0.12.6 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[26.937s] -- Configuring done
+[34.925s] -- Generating done
+[34.928s] -- Build files have been written to: /home/user/ros2_ws/build/simple_grasping
+[34.959s] Invoked command in '/home/user/ros2_ws/build/simple_grasping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=228 _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/simple_grasping_ros2/simple_grasping -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/simple_grasping
+[34.962s] Invoking command in '/home/user/ros2_ws/build/simple_grasping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=228 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/simple_grasping -- -j8 -l8
+[35.036s] [  5%] [32mBuilding CXX object CMakeFiles/basic_grasping_perception_node.dir/rclcpp_components/node_main_basic_grasping_perception_node.cpp.o[0m
+[35.038s] [ 10%] [32mBuilding CXX object CMakeFiles/grasp_planner_node.dir/rclcpp_components/node_main_grasp_planner_node.cpp.o[0m
+[35.042s] [ 15%] [32mBuilding CXX object CMakeFiles/simple_grasping.dir/src/cloud_tools.cpp.o[0m
+[35.049s] [ 21%] [32mBuilding CXX object CMakeFiles/simple_grasping.dir/src/shape_extraction.cpp.o[0m
+[35.050s] [ 26%] [32mBuilding CXX object CMakeFiles/simple_grasping.dir/src/object_support_segmentation.cpp.o[0m
+[39.580s] [ 31%] [32m[1mLinking CXX executable basic_grasping_perception_node[0m
+[39.683s] [ 36%] [32m[1mLinking CXX executable grasp_planner_node[0m
+[39.818s] [ 36%] Built target basic_grasping_perception_node
+[39.870s] [ 36%] Built target grasp_planner_node
+[39.876s] [ 42%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[39.883s] [ 47%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[42.213s] [ 52%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[44.545s] [ 57%] [32mBuilding CXX object CMakeFiles/simple_grasping.dir/src/shape_grasp_planner.cpp.o[0m
+[45.690s] [ 63%] [32m[1mLinking CXX static library libgtest.a[0m
+[62.640s] [ 68%] [32m[1mLinking CXX shared library libsimple_grasping.so[0m
+[65.484s] [ 68%] Built target gtest_main
+[65.559s] [ 68%] Built target gtest
+[80.764s] [ 68%] Built target simple_grasping
+[80.796s] [ 73%] [32mBuilding CXX object CMakeFiles/grasp_planner.dir/src/grasp_planner_node.cpp.o[0m
+[80.799s] [ 78%] [32mBuilding CXX object CMakeFiles/basic_grasping_perception.dir/src/basic_grasping_perception.cpp.o[0m
+[86.582s] [ 84%] [32m[1mLinking CXX shared library libgrasp_planner.so[0m
+[87.528s] [ 84%] Built target grasp_planner
+[87.560s] [ 89%] [32mBuilding CXX object CMakeFiles/simple_grasping_test_shape_extraction.dir/test/test_shape_extraction.cpp.o[0m
+[92.663s] [ 94%] [32m[1mLinking CXX executable simple_grasping_test_shape_extraction[0m
+[94.364s] [ 94%] Built target simple_grasping_test_shape_extraction
+[101.868s] [100%] [32m[1mLinking CXX shared library libbasic_grasping_perception.so[0m
+[104.006s] [100%] Built target basic_grasping_perception
+[104.020s] Invoked command in '/home/user/ros2_ws/build/simple_grasping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=228 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/simple_grasping -- -j8 -l8
+[104.124s] Invoking command in '/home/user/ros2_ws/build/simple_grasping': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=228 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/simple_grasping
+[104.132s] -- Install configuration: ""
+[104.132s] -- Installing: /home/user/ros2_ws/install/simple_grasping/lib/simple_grasping/basic_grasping_perception_node
+[104.133s] -- Set runtime path of "/home/user/ros2_ws/install/simple_grasping/lib/simple_grasping/basic_grasping_perception_node" to ""
+[104.133s] -- Installing: /home/user/ros2_ws/install/simple_grasping/lib/simple_grasping/grasp_planner_node
+[104.134s] -- Set runtime path of "/home/user/ros2_ws/install/simple_grasping/lib/simple_grasping/grasp_planner_node" to ""
+[104.134s] -- Installing: /home/user/ros2_ws/install/simple_grasping/include
+[104.134s] -- Installing: /home/user/ros2_ws/install/simple_grasping/include/simple_grasping
+[104.134s] -- Installing: /home/user/ros2_ws/install/simple_grasping/include/simple_grasping/shape_extraction.h
+[104.134s] -- Installing: /home/user/ros2_ws/install/simple_grasping/include/simple_grasping/object_support_segmentation.h
+[104.134s] -- Installing: /home/user/ros2_ws/install/simple_grasping/include/simple_grasping/shape_grasp_planner.h
+[104.134s] -- Installing: /home/user/ros2_ws/install/simple_grasping/include/simple_grasping/cloud_tools.h
+[104.134s] -- Installing: /home/user/ros2_ws/install/simple_grasping/lib/simple_grasping/do_perception.py
+[104.135s] -- Installing: /home/user/ros2_ws/install/simple_grasping/lib/libsimple_grasping.so
+[104.146s] -- Set runtime path of "/home/user/ros2_ws/install/simple_grasping/lib/libsimple_grasping.so" to ""
+[104.146s] -- Installing: /home/user/ros2_ws/install/simple_grasping/lib/libbasic_grasping_perception.so
+[104.161s] -- Set runtime path of "/home/user/ros2_ws/install/simple_grasping/lib/libbasic_grasping_perception.so" to ""
+[104.162s] -- Installing: /home/user/ros2_ws/install/simple_grasping/lib/libgrasp_planner.so
+[104.164s] -- Set runtime path of "/home/user/ros2_ws/install/simple_grasping/lib/libgrasp_planner.so" to ""
+[104.164s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/library_path.sh
+[104.165s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/library_path.dsv
+[104.165s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/ament_index/resource_index/package_run_dependencies/simple_grasping
+[104.165s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/ament_index/resource_index/parent_prefix_path/simple_grasping
+[104.166s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/ament_prefix_path.sh
+[104.166s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/ament_prefix_path.dsv
+[104.166s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/path.sh
+[104.167s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/environment/path.dsv
+[104.167s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/local_setup.bash
+[104.167s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/local_setup.sh
+[104.167s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/local_setup.zsh
+[104.168s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/local_setup.dsv
+[104.168s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.dsv
+[104.168s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/ament_index/resource_index/packages/simple_grasping
+[104.169s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/ament_index/resource_index/rclcpp_components/simple_grasping
+[104.169s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/cmake/ament_cmake_export_include_directories-extras.cmake
+[104.169s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/cmake/ament_cmake_export_libraries-extras.cmake
+[104.169s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/cmake/ament_cmake_export_dependencies-extras.cmake
+[104.170s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/cmake/simple_graspingConfig.cmake
+[104.170s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/cmake/simple_graspingConfig-version.cmake
+[104.170s] -- Installing: /home/user/ros2_ws/install/simple_grasping/share/simple_grasping/package.xml
+[104.172s] Invoked command in '/home/user/ros2_ws/build/simple_grasping' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=228 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/simple_grasping

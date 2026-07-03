@@ -1,0 +1,56 @@
+[0.572s] Invoking command in '/home/user/ros2_ws/build/robotiq_85_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=23 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotiq_85_description -- -j8 -l8
+[3.514s] Invoked command in '/home/user/ros2_ws/build/robotiq_85_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=23 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/robotiq_85_description -- -j8 -l8
+[3.576s] Invoking command in '/home/user/ros2_ws/build/robotiq_85_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=23 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotiq_85_description
+[3.585s] -- Install configuration: ""
+[3.585s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/config
+[3.590s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/config/gripper_controller.yaml
+[3.590s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/config/gripper_controller2.yaml
+[3.591s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/config/view_gripper.rviz
+[3.591s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/launch
+[3.592s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/launch/gazebo.launch.py
+[3.593s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/launch/view_gripper.launch.py
+[3.593s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/launch/gripper_sim.launch.py
+[3.594s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/launch/spawn_robot.launch.py
+[3.594s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes
+[3.594s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/collision
+[3.595s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/collision/ur_to_robotiq_adapter.stl
+[3.595s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/collision/robotiq_85_finger_link.stl
+[3.595s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/collision/robotiq_85_base_link.stl
+[3.595s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/collision/robotiq_85_finger_tip_link.stl
+[3.596s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/collision/robotiq_85_inner_knuckle_link.stl
+[3.596s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/collision/robotiq_85_knuckle_link.stl
+[3.596s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/visual
+[3.597s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/visual/robotiq_85_knuckle_link.dae
+[3.597s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/visual/robotiq_85_base_link.dae
+[3.597s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/visual/robotiq_85_inner_knuckle_link.dae
+[3.597s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/visual/ur_to_robotiq_adapter.dae
+[3.597s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/visual/robotiq_85_finger_link.dae
+[3.597s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/meshes/visual/robotiq_85_finger_tip_link.dae
+[3.598s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf
+[3.598s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/robotiq_85_gripper_macro_gz.urdf.xacro
+[3.600s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/robotiq_arg85_description.urdf.xacro
+[3.600s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/robotiq_85_gripper_gz.ros2_control.xacro
+[3.600s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/robotiq_85_gripper.transmission.xacro
+[3.600s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/right_robotiq_85_gripper.urdf.xacro
+[3.600s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/robotiq_85_gripper.urdf.xacro
+[3.601s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/robotiq_85_gripper.ros2_control.xacro
+[3.601s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/robotiq_85_gripper_sim_base.urdf.xacro
+[3.601s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/robotiq_85_gripper_macro.urdf.xacro
+[3.602s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/left_robotiq_85_gripper.urdf.xacro
+[3.602s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/urdf/ur_to_robotiq_adapter.urdf.xacro
+[3.603s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/ament_index/resource_index/package_run_dependencies/robotiq_85_description
+[3.604s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/ament_index/resource_index/parent_prefix_path/robotiq_85_description
+[3.604s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/environment/ament_prefix_path.sh
+[3.605s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/environment/ament_prefix_path.dsv
+[3.605s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/environment/path.sh
+[3.606s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/environment/path.dsv
+[3.607s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/local_setup.bash
+[3.607s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/local_setup.sh
+[3.608s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/local_setup.zsh
+[3.608s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/local_setup.dsv
+[3.610s] -- Installing: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.dsv
+[3.611s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/ament_index/resource_index/packages/robotiq_85_description
+[3.612s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/cmake/robotiq_85_descriptionConfig.cmake
+[3.612s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/cmake/robotiq_85_descriptionConfig-version.cmake
+[3.612s] -- Up-to-date: /home/user/ros2_ws/install/robotiq_85_description/share/robotiq_85_description/package.xml
+[3.626s] Invoked command in '/home/user/ros2_ws/build/robotiq_85_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=23 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/robotiq_85_description

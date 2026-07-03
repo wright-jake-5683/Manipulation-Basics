@@ -1,0 +1,311 @@
+[2.039s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'moveit2_scripts']
+[2.039s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['moveit2_scripts'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], lookup_in_workspace=False, cargo_args=None, clean_build=False, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, meson_args=[], ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_alias.argument_parser.alias.AliasArgumentDecorator object at 0x7fd401755bd0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fd401573b80>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fd401573b80>>, mixin_verb=('build',))
+[2.099s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.100s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.100s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.100s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.100s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.100s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.100s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/user/ros2_ws'
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ament_cargo']
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ament_cargo'
+[2.101s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.101s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cargo', 'cmake', 'meson', 'python']
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cargo'
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'meson'
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ament_cargo']
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ament_cargo'
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cargo', 'cmake', 'meson', 'python']
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cargo'
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'meson'
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ignore', 'ignore_ament_install']
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ignore'
+[2.122s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ignore_ament_install'
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['colcon_pkg']
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'colcon_pkg'
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['colcon_meta']
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'colcon_meta'
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ament_cargo']
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ament_cargo'
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ros']
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ros'
+[2.128s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Description' with type 'ros.ament_cmake' and name 'ur_description'
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extensions ['ignore', 'ignore_ament_install']
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'ignore'
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'ignore_ament_install'
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extensions ['colcon_pkg']
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'colcon_pkg'
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extensions ['colcon_meta']
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'colcon_meta'
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extensions ['ament_cargo']
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'ament_cargo'
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extensions ['ros']
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit2_scripts) by extension 'ros'
+[2.131s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit2_scripts' with type 'ros.ament_cmake' and name 'moveit2_scripts'
+[2.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'ignore'
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'ignore_ament_install'
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extensions ['colcon_pkg']
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'colcon_pkg'
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extensions ['colcon_meta']
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'colcon_meta'
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extensions ['ament_cargo']
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'ament_cargo'
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extensions ['ros']
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_moveit_config) by extension 'ros'
+[2.133s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_moveit_config' with type 'ros.ament_cmake' and name 'my_moveit_config'
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['ignore', 'ignore_ament_install']
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'ignore'
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'ignore_ament_install'
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['colcon_pkg']
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'colcon_pkg'
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['colcon_meta']
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'colcon_meta'
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['ament_cargo']
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'ament_cargo'
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['ros']
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'ros'
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['cargo', 'cmake', 'meson', 'python']
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'cargo'
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'cmake'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'meson'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'python'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extensions ['python_setup_py']
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper) by extension 'python_setup_py'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extensions ['ignore', 'ignore_ament_install']
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'ignore'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'ignore_ament_install'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extensions ['colcon_pkg']
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'colcon_pkg'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extensions ['colcon_meta']
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'colcon_meta'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extensions ['ament_cargo']
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'ament_cargo'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extensions ['ros']
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_description) by extension 'ros'
+[2.135s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_85_gripper/robotiq_85_description' with type 'ros.ament_cmake' and name 'robotiq_85_description'
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extensions ['ignore', 'ignore_ament_install']
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'ignore'
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'ignore_ament_install'
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extensions ['colcon_pkg']
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'colcon_pkg'
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extensions ['colcon_meta']
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'colcon_meta'
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extensions ['ament_cargo']
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'ament_cargo'
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extensions ['ros']
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_driver) by extension 'ros'
+[2.136s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_85_gripper/robotiq_85_driver' with type 'ros.ament_python' and name 'robotiq_85_driver'
+[2.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extensions ['ignore', 'ignore_ament_install']
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'ignore'
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'ignore_ament_install'
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extensions ['colcon_pkg']
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'colcon_pkg'
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extensions ['colcon_meta']
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'colcon_meta'
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extensions ['ament_cargo']
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'ament_cargo'
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extensions ['ros']
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_gripper) by extension 'ros'
+[2.137s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_85_gripper/robotiq_85_gripper' with type 'ros.ament_cmake' and name 'robotiq_85_gripper'
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extensions ['ignore', 'ignore_ament_install']
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'ignore'
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'ignore_ament_install'
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extensions ['colcon_pkg']
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'colcon_pkg'
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extensions ['colcon_meta']
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'colcon_meta'
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extensions ['ament_cargo']
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'ament_cargo'
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extensions ['ros']
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotiq_85_gripper/robotiq_85_msgs) by extension 'ros'
+[2.139s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotiq_85_gripper/robotiq_85_msgs' with type 'ros.ament_cmake' and name 'robotiq_85_msgs'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['ignore', 'ignore_ament_install']
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'ignore'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'ignore_ament_install'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['colcon_pkg']
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'colcon_pkg'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['colcon_meta']
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'colcon_meta'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['ament_cargo']
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'ament_cargo'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['ros']
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'ros'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['cargo', 'cmake', 'meson', 'python']
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'cargo'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'cmake'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'meson'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'python'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extensions ['python_setup_py']
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors) by extension 'python_setup_py'
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extensions ['ignore', 'ignore_ament_install']
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'ignore'
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'ignore_ament_install'
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extensions ['colcon_pkg']
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'colcon_pkg'
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extensions ['colcon_meta']
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'colcon_meta'
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extensions ['ament_cargo']
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'ament_cargo'
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extensions ['ros']
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors) by extension 'ros'
+[2.141s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotnik_sensors/robotnik_sensors' with type 'ros.ament_cmake' and name 'robotnik_sensors'
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'ignore'
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'ignore_ament_install'
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extensions ['colcon_pkg']
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'colcon_pkg'
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extensions ['colcon_meta']
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'colcon_meta'
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extensions ['ament_cargo']
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'ament_cargo'
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extensions ['ros']
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotnik_sensors/robotnik_sensors_gazebo) by extension 'ros'
+[2.142s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotnik_sensors/robotnik_sensors_gazebo' with type 'ros.ament_cmake' and name 'robotnik_sensors_gazebo'
+[2.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.214s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robotiq_85_description' in 'src/robotiq_85_gripper/robotiq_85_description'
+[2.214s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robotiq_85_msgs' in 'src/robotiq_85_gripper/robotiq_85_msgs'
+[2.214s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robotnik_sensors' in 'src/robotnik_sensors/robotnik_sensors'
+[2.214s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ur_description' in 'src/Universal_Robots_ROS2_Description'
+[2.214s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'my_moveit_config' in 'src/my_moveit_config'
+[2.214s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robotiq_85_driver' in 'src/robotiq_85_gripper/robotiq_85_driver'
+[2.214s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robotnik_sensors_gazebo' in 'src/robotnik_sensors/robotnik_sensors_gazebo'
+[2.214s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robotiq_85_gripper' in 'src/robotiq_85_gripper/robotiq_85_gripper'
+[2.247s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.247s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.292s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 19 installed packages in /home/simulations/ros2_sims_ws/install
+[2.313s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/user/ros2_ws/install
+[2.367s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 506 installed packages in /opt/ros/humble
+[2.371s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'lookup_in_workspace' from command line to 'False'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cargo_args' from command line to 'None'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'clean_build' from command line to 'False'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_args' from command line to 'None'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_target' from command line to 'None'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_clean_cache' from command line to 'False'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_clean_first' from command line to 'False'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'cmake_force_configure' from command line to 'False'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'meson_args' from command line to '[]'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'ament_cmake_args' from command line to 'None'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'catkin_cmake_args' from command line to 'None'
+[2.550s] Level 5:colcon.colcon_core.verb:set package 'moveit2_scripts' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.550s] DEBUG:colcon.colcon_core.verb:Building package 'moveit2_scripts' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/ros2_ws/build/moveit2_scripts', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/ros2_ws/install/moveit2_scripts', 'lookup_in_workspace': False, 'merge_install': False, 'meson_args': [], 'path': '/home/user/ros2_ws/src/moveit2_scripts', 'symlink_install': False, 'test_result_base': None}
+[2.567s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.583s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.584s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/ros2_ws/src/moveit2_scripts' with build type 'ament_cmake'
+[2.584s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/ros2_ws/src/moveit2_scripts'
+[2.603s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.604s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Allocated ROS_DOMAIN_ID=219 for '/home/user/ros2_ws/build/moveit2_scripts'
+[2.604s] INFO:colcon.colcon_core.shell:Skip shell extension 'ros_domain_id' for command environment: 
+[2.604s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.604s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.834s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/moveit2_scripts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/moveit2_scripts -- -j8 -l8
+[22.262s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/moveit2_scripts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/moveit2_scripts -- -j8 -l8
+[22.372s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/ros2_ws/build/moveit2_scripts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/moveit2_scripts
+[22.391s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit2_scripts)
+[22.392s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/ros2_ws/build/moveit2_scripts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/moveit2_scripts
+[22.415s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts' for CMake module files
+[22.416s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts' for CMake config files
+[22.416s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit2_scripts', 'cmake_prefix_path')
+[22.433s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.ps1'
+[22.434s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.dsv'
+[22.434s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.sh'
+[22.436s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib'
+[22.436s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/bin'
+[22.436s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib/pkgconfig/moveit2_scripts.pc'
+[22.437s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib/python3.10/site-packages'
+[22.437s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/bin'
+[22.460s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.ps1'
+[22.461s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.dsv'
+[22.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.sh'
+[22.464s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.bash'
+[22.465s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.zsh'
+[22.467s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/moveit2_scripts/share/colcon-core/packages/moveit2_scripts)
+[22.579s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveit2_scripts)
+[22.597s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts' for CMake module files
+[22.597s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts' for CMake config files
+[22.598s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveit2_scripts', 'cmake_prefix_path')
+[22.615s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.ps1'
+[22.616s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.dsv'
+[22.616s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/hook/cmake_prefix_path.sh'
+[22.617s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib'
+[22.617s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/bin'
+[22.617s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib/pkgconfig/moveit2_scripts.pc'
+[22.617s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/lib/python3.10/site-packages'
+[22.617s] Level 1:colcon.colcon_core.environment:checking '/home/user/ros2_ws/install/moveit2_scripts/bin'
+[22.632s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.ps1'
+[22.633s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.dsv'
+[22.634s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.sh'
+[22.634s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.bash'
+[22.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.zsh'
+[22.635s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/ros2_ws/install/moveit2_scripts/share/colcon-core/packages/moveit2_scripts)
+[22.636s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[22.636s] DEBUG:colcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id:Released ROS_DOMAIN_ID=219 for '/home/user/ros2_ws/build/moveit2_scripts'
+[22.636s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[22.636s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[22.636s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[22.670s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[22.670s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[22.670s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[22.670s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[22.672s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[22.673s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[22.693s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.ps1'
+[22.694s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/ros2_ws/install/_local_setup_util_ps1.py'
+[22.697s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.ps1'
+[22.718s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.sh'
+[22.719s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/ros2_ws/install/_local_setup_util_sh.py'
+[22.720s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.sh'
+[22.736s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.bash'
+[22.737s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.bash'
+[22.756s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/ros2_ws/install/local_setup.zsh'
+[22.756s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/ros2_ws/install/setup.zsh'
+[22.780s] INFO:colcon.colcon_core.shell:Creating '/home/user/ros2_ws/install/spawn_shell.bash'

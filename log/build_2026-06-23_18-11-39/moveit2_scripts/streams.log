@@ -1,0 +1,96 @@
+[0.170s] Invoking command in '/home/user/ros2_ws/build/moveit2_scripts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/moveit2_scripts -- -j8 -l8
+[0.218s] -- Found ament_cmake: 1.3.4 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.486s] -- Found rclcpp: 16.0.4 (/opt/ros/humble/share/rclcpp/cmake)
+[0.551s] -- Found rosidl_generator_c: 3.1.4 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.556s] -- Found rosidl_adapter: 3.1.4 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.570s] -- Found rosidl_generator_cpp: 3.1.4 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.585s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.615s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.709s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.712s] -- Found rmw_fastrtps_cpp: 6.2.2 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.940s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.190s] -- Found rclcpp_action: 16.0.4 (/opt/ros/humble/share/rclcpp_action/cmake)
+[1.338s] -- Found moveit_core: 2.5.4 (/opt/ros/humble/share/moveit_core/cmake)
+[1.361s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[1.380s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[1.541s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[2.025s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.476s] -- Found moveit_ros_planning: 2.5.4 (/opt/ros/humble/share/moveit_ros_planning/cmake)
+[3.482s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[4.080s] -- Found moveit_ros_planning_interface: 2.5.4 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[4.086s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[4.345s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[4.673s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[5.296s] -- Found interactive_markers: 2.3.2 (/opt/ros/humble/share/interactive_markers/cmake)
+[5.311s] -- Found control_msgs: 4.4.0 (/opt/ros/humble/share/control_msgs/cmake)
+[5.740s] -- Found ament_lint_auto: 0.12.6 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.826s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.828s] -- Configured cppcheck include dirs: /home/user/ros2_ws/src/moveit2_scripts/include
+[5.828s] -- Configured cppcheck exclude dirs and/or files: 
+[5.829s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.830s] -- Added test 'lint_cmake' to check CMake code style
+[5.831s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.833s] -- Added test 'uncrustify' to check C / C++ code style
+[5.833s] -- Configured uncrustify additional arguments: 
+[5.834s] -- Added test 'xmllint' to check XML markup files
+[5.835s] -- Configuring done
+[5.996s] -- Generating done
+[6.001s] -- Build files have been written to: /home/user/ros2_ws/build/moveit2_scripts
+[6.047s] [35m[1mConsolidate compiler generated dependencies of target goal_pose_trajectory[0m
+[6.052s] [35m[1mConsolidate compiler generated dependencies of target joint_space_trajectory[0m
+[6.088s] [ 11%] Built target goal_pose_trajectory
+[6.103s] [ 22%] Built target joint_space_trajectory
+[6.106s] [35m[1mConsolidate compiler generated dependencies of target kinematics_plugin_trajectory[0m
+[6.135s] [ 27%] [32mBuilding CXX object CMakeFiles/pick_and_place_trajectory.dir/src/pick_and_place_trajectory.cpp.o[0m
+[6.141s] [ 38%] Built target kinematics_plugin_trajectory
+[6.157s] [35m[1mConsolidate compiler generated dependencies of target draw_x_cartesian_trajectory[0m
+[6.207s] [ 50%] Built target draw_x_cartesian_trajectory
+[6.225s] [35m[1mConsolidate compiler generated dependencies of target cartesian_trajectory[0m
+[6.266s] [ 61%] Built target cartesian_trajectory
+[6.285s] [35m[1mConsolidate compiler generated dependencies of target approach_retreat_trajectory[0m
+[6.334s] [ 72%] Built target approach_retreat_trajectory
+[6.354s] [35m[1mConsolidate compiler generated dependencies of target gripper_control[0m
+[6.403s] [ 83%] Built target gripper_control
+[6.423s] [35m[1mConsolidate compiler generated dependencies of target execute_joint_space_trajectory[0m
+[6.463s] [ 94%] Built target execute_joint_space_trajectory
+[16.199s] [100%] [32m[1mLinking CXX executable pick_and_place_trajectory[0m
+[16.568s] [100%] Built target pick_and_place_trajectory
+[16.583s] Invoked command in '/home/user/ros2_ws/build/moveit2_scripts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=79 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/moveit2_scripts -- -j8 -l8
+[16.712s] Invoking command in '/home/user/ros2_ws/build/moveit2_scripts': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=79 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/moveit2_scripts
+[16.720s] -- Install configuration: ""
+[16.720s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/joint_space_trajectory
+[16.721s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/goal_pose_trajectory
+[16.721s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/execute_joint_space_trajectory
+[16.721s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/gripper_control
+[16.721s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/approach_retreat_trajectory
+[16.722s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/cartesian_trajectory
+[16.722s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/draw_x_cartesian_trajectory
+[16.722s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/kinematics_plugin_trajectory
+[16.723s] -- Installing: /home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/pick_and_place_trajectory
+[16.724s] -- Set runtime path of "/home/user/ros2_ws/install/moveit2_scripts/lib/moveit2_scripts/pick_and_place_trajectory" to ""
+[16.728s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch
+[16.729s] -- Installing: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/pick_and_place_trajectory.cpp
+[16.729s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/joint_space_trajectory.launch.py
+[16.729s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/execute_joint_space_trajectory.launch.py
+[16.729s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/kinematics_plugin_trajectory.launch.py
+[16.729s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/goal_pose_trajectory.launch.py
+[16.729s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/approach_retreat_trajectory.launch.py
+[16.729s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/cartesian_trajectory.launch.py
+[16.729s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/gripper_control.launch.py
+[16.729s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/launch/draw_x_cartesian_trajectory.launch.py
+[16.729s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/ament_index/resource_index/package_run_dependencies/moveit2_scripts
+[16.729s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/ament_index/resource_index/parent_prefix_path/moveit2_scripts
+[16.730s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/environment/ament_prefix_path.sh
+[16.730s] -- Installing: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/environment/ament_prefix_path.dsv
+[16.730s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/environment/path.sh
+[16.730s] -- Installing: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/environment/path.dsv
+[16.730s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/local_setup.bash
+[16.730s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/local_setup.sh
+[16.730s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/local_setup.zsh
+[16.730s] -- Installing: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/local_setup.dsv
+[16.731s] -- Installing: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.dsv
+[16.731s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/ament_index/resource_index/packages/moveit2_scripts
+[16.731s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/cmake/moveit2_scriptsConfig.cmake
+[16.731s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/cmake/moveit2_scriptsConfig-version.cmake
+[16.731s] -- Up-to-date: /home/user/ros2_ws/install/moveit2_scripts/share/moveit2_scripts/package.xml
+[16.731s] Invoked command in '/home/user/ros2_ws/build/moveit2_scripts' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=79 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/moveit2_scripts

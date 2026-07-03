@@ -1,0 +1,203 @@
+[0.047s] Invoking command in '/home/user/ros2_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=79 _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/Universal_Robots_ROS2_Description -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/ur_description
+[0.156s] -- The C compiler identification is GNU 11.3.0
+[0.249s] -- The CXX compiler identification is GNU 11.3.0
+[0.261s] -- Detecting C compiler ABI info
+[0.391s] -- Detecting C compiler ABI info - done
+[0.404s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.404s] -- Detecting C compile features
+[0.405s] -- Detecting C compile features - done
+[0.411s] -- Detecting CXX compiler ABI info
+[0.603s] -- Detecting CXX compiler ABI info - done
+[0.627s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.628s] -- Detecting CXX compile features
+[0.628s] -- Detecting CXX compile features - done
+[0.643s] -- Found ament_cmake: 1.3.4 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.973s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.6") found components: Interpreter 
+[1.228s] -- Found ament_cmake_pytest: 1.3.4 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[2.441s] -- Configuring done
+[2.446s] -- Generating done
+[2.447s] -- Build files have been written to: /home/user/ros2_ws/build/ur_description
+[2.472s] Invoked command in '/home/user/ros2_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=79 _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/Universal_Robots_ROS2_Description -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/ur_description
+[2.472s] Invoking command in '/home/user/ros2_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=79 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/ur_description -- -j8 -l8
+[2.579s] Invoked command in '/home/user/ros2_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=79 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/ur_description -- -j8 -l8
+[2.725s] Invoking command in '/home/user/ros2_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=79 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/ur_description
+[2.740s] -- Install configuration: ""
+[2.740s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config
+[2.747s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur16e
+[2.747s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur16e/visual_parameters.yaml
+[2.747s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur16e/default_kinematics.yaml
+[2.747s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur16e/joint_limits.yaml
+[2.747s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur16e/physical_parameters.yaml
+[2.747s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur10e
+[2.747s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur10e/visual_parameters.yaml
+[2.748s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur10e/default_kinematics.yaml
+[2.748s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur10e/joint_limits.yaml
+[2.748s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur10e/physical_parameters.yaml
+[2.748s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur3
+[2.748s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur3/visual_parameters.yaml
+[2.748s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur3/default_kinematics.yaml
+[2.748s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur3/joint_limits.yaml
+[2.748s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur3/physical_parameters.yaml
+[2.748s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur5
+[2.748s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur5/visual_parameters.yaml
+[2.749s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur5/default_kinematics.yaml
+[2.749s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur5/joint_limits.yaml
+[2.749s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur5/physical_parameters.yaml
+[2.749s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur10
+[2.749s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur10/visual_parameters.yaml
+[2.749s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur10/default_kinematics.yaml
+[2.750s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur10/joint_limits.yaml
+[2.750s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur10/physical_parameters.yaml
+[2.751s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur5e
+[2.751s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur5e/visual_parameters.yaml
+[2.751s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur5e/default_kinematics.yaml
+[2.751s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur5e/joint_limits.yaml
+[2.751s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur5e/physical_parameters.yaml
+[2.751s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/initial_positions.yaml
+[2.751s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur3e
+[2.751s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur3e/visual_parameters.yaml
+[2.752s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur3e/default_kinematics.yaml
+[2.752s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur3e/joint_limits.yaml
+[2.752s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/config/ur3e/physical_parameters.yaml
+[2.752s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/launch
+[2.752s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/launch/view_ur.launch.py
+[2.752s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes
+[2.752s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur16e
+[2.753s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur16e/collision
+[2.753s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur16e/collision/upperarm.stl
+[2.753s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur16e/collision/forearm.stl
+[2.753s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur16e/visual
+[2.754s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur16e/visual/upperarm.dae
+[2.754s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur16e/visual/forearm.dae
+[2.754s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e
+[2.754s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/collision
+[2.754s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/upperarm.stl
+[2.754s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist1.stl
+[2.755s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist3.stl
+[2.755s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/base.stl
+[2.755s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/shoulder.stl
+[2.755s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/forearm.stl
+[2.755s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/collision/wrist2.stl
+[2.755s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/visual
+[2.755s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/base.dae
+[2.755s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist3.dae
+[2.756s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/upperarm.dae
+[2.761s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist2.dae
+[2.763s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/forearm.dae
+[2.765s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/wrist1.dae
+[2.768s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10e/visual/shoulder.dae
+[2.773s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3
+[2.773s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/collision
+[2.773s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/collision/upperarm.stl
+[2.773s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist1.stl
+[2.773s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist3.stl
+[2.773s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/collision/base.stl
+[2.774s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/collision/shoulder.stl
+[2.774s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/collision/forearm.stl
+[2.774s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/collision/wrist2.stl
+[2.774s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/visual
+[2.774s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/visual/base.dae
+[2.775s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist3.dae
+[2.775s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/visual/upperarm.dae
+[2.779s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist2.dae
+[2.780s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/visual/forearm.dae
+[2.781s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/visual/wrist1.dae
+[2.782s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3/visual/shoulder.dae
+[2.785s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5
+[2.785s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/collision
+[2.785s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/collision/upperarm.stl
+[2.785s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist1.stl
+[2.786s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist3.stl
+[2.786s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/collision/base.stl
+[2.786s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/collision/shoulder.stl
+[2.787s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/collision/forearm.stl
+[2.787s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/collision/wrist2.stl
+[2.787s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/visual
+[2.787s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/visual/base.dae
+[2.787s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist3.dae
+[2.787s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/visual/upperarm.dae
+[2.790s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist2.dae
+[2.792s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/visual/forearm.dae
+[2.794s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/visual/wrist1.dae
+[2.799s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5/visual/shoulder.dae
+[2.808s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10
+[2.809s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/collision
+[2.812s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/collision/upperarm.stl
+[2.812s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist1.stl
+[2.812s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist3.stl
+[2.812s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/collision/base.stl
+[2.812s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/collision/shoulder.stl
+[2.813s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/collision/forearm.stl
+[2.813s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/collision/wrist2.stl
+[2.813s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/visual
+[2.813s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/visual/base.dae
+[2.813s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist3.dae
+[2.813s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/visual/upperarm.dae
+[2.817s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist2.dae
+[2.822s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/visual/forearm.dae
+[2.826s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/visual/wrist1.dae
+[2.829s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur10/visual/shoulder.dae
+[2.830s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e
+[2.830s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/collision
+[2.831s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/upperarm.stl
+[2.831s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist1.stl
+[2.831s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist3.stl
+[2.832s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/base.stl
+[2.832s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/shoulder.stl
+[2.832s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/forearm.stl
+[2.832s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/collision/wrist2.stl
+[2.833s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/visual
+[2.833s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/base.dae
+[2.833s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist3.dae
+[2.833s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/upperarm.dae
+[2.837s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist2.dae
+[2.839s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/forearm.dae
+[2.841s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/wrist1.dae
+[2.843s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur5e/visual/shoulder.dae
+[2.845s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e
+[2.845s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/collision
+[2.845s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/upperarm.stl
+[2.845s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist1.stl
+[2.845s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist3.stl
+[2.846s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/base.stl
+[2.846s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/shoulder.stl
+[2.846s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/forearm.stl
+[2.847s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/collision/wrist2.stl
+[2.847s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/visual
+[2.847s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/base.dae
+[2.848s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist3.dae
+[2.848s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/upperarm.dae
+[2.853s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist2.dae
+[2.855s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/forearm.dae
+[2.859s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/wrist1.dae
+[2.859s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/meshes/ur3e/visual/shoulder.dae
+[2.867s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/rviz
+[2.867s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/rviz/view_robot.rviz
+[2.867s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/urdf
+[2.867s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/urdf/inc
+[2.868s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/urdf/inc/ur_transmissions.xacro
+[2.868s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/urdf/inc/ur_common.xacro
+[2.868s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/urdf/ur_macro.xacro
+[2.868s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/urdf/ur_moveit.urdf.xacro
+[2.868s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/urdf/initial_positions.yaml
+[2.869s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/urdf/ur.ros2_control.xacro
+[2.869s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/urdf/ur.urdf.xacro
+[2.869s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/test
+[2.869s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/test/test_ur_urdf_xacro.py
+[2.869s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/test/test_view_ur_launch.py
+[2.869s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ament_index/resource_index/package_run_dependencies/ur_description
+[2.869s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ament_index/resource_index/parent_prefix_path/ur_description
+[2.869s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/environment/ament_prefix_path.sh
+[2.870s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/environment/ament_prefix_path.dsv
+[2.870s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/environment/path.sh
+[2.870s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/environment/path.dsv
+[2.870s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/local_setup.bash
+[2.870s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/local_setup.sh
+[2.870s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/local_setup.zsh
+[2.870s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/local_setup.dsv
+[2.871s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/package.dsv
+[2.877s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ament_index/resource_index/packages/ur_description
+[2.878s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/cmake/ur_descriptionConfig.cmake
+[2.879s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/cmake/ur_descriptionConfig-version.cmake
+[2.880s] -- Installing: /home/user/ros2_ws/install/ur_description/share/ur_description/package.xml
+[2.880s] Invoked command in '/home/user/ros2_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=79 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/ur_description

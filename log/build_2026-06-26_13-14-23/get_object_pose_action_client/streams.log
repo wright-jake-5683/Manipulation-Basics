@@ -1,0 +1,23 @@
+[0.358s] Invoking command in '/home/user/ros2_ws/build/get_object_pose_action_client': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=61 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/get_object_pose_action_client -- -j8 -l8
+[4.445s] [100%] Built target get_object_pose_action_client
+[4.475s] Invoked command in '/home/user/ros2_ws/build/get_object_pose_action_client' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=61 _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/get_object_pose_action_client -- -j8 -l8
+[4.614s] Invoking command in '/home/user/ros2_ws/build/get_object_pose_action_client': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=61 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/get_object_pose_action_client
+[4.621s] -- Install configuration: ""
+[4.622s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/lib/get_object_pose_action_client/get_object_pose_action_client
+[4.622s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client//launch
+[4.622s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/ament_index/resource_index/package_run_dependencies/get_object_pose_action_client
+[4.622s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/ament_index/resource_index/parent_prefix_path/get_object_pose_action_client
+[4.622s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/environment/ament_prefix_path.sh
+[4.623s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/environment/ament_prefix_path.dsv
+[4.623s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/environment/path.sh
+[4.623s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/environment/path.dsv
+[4.623s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/local_setup.bash
+[4.623s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/local_setup.sh
+[4.623s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/local_setup.zsh
+[4.624s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/local_setup.dsv
+[4.624s] -- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.dsv
+[4.624s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/ament_index/resource_index/packages/get_object_pose_action_client
+[4.625s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/cmake/get_object_pose_action_clientConfig.cmake
+[4.626s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/cmake/get_object_pose_action_clientConfig-version.cmake
+[4.626s] -- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.xml
+[4.632s] Invoked command in '/home/user/ros2_ws/build/get_object_pose_action_client' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/ros2test:/home/simulations/ros2_sims_ws/install/robotiq_85_driver:/home/user/ros2_ws/install/robotiq_85_driver:/opt/ros/humble ROS_DOMAIN_ID=61 _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/get_object_pose_action_client

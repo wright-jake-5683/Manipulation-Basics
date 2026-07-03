@@ -1,0 +1,20 @@
+[35m[1mConsolidate compiler generated dependencies of target get_object_pose_action_client[0m
+[100%] Built target get_object_pose_action_client
+-- Install configuration: ""
+-- Up-to-date: /home/user/ros2_ws/install/get_object_pose_action_client/lib/get_object_pose_action_client/get_object_pose_action_client
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client//launch
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/ament_index/resource_index/package_run_dependencies/get_object_pose_action_client
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/ament_index/resource_index/parent_prefix_path/get_object_pose_action_client
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/environment/ament_prefix_path.sh
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/environment/ament_prefix_path.dsv
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/environment/path.sh
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/environment/path.dsv
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/local_setup.bash
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/local_setup.sh
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/local_setup.zsh
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/local_setup.dsv
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.dsv
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/ament_index/resource_index/packages/get_object_pose_action_client
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/cmake/get_object_pose_action_clientConfig.cmake
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/cmake/get_object_pose_action_clientConfig-version.cmake
+-- Installing: /home/user/ros2_ws/install/get_object_pose_action_client/share/get_object_pose_action_client/package.xml

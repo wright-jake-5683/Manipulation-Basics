@@ -1,0 +1,4 @@
+source;share/get_object_pose_action_client/local_setup.bash
+source;share/get_object_pose_action_client/local_setup.dsv
+source;share/get_object_pose_action_client/local_setup.sh
+source;share/get_object_pose_action_client/local_setup.zsh

@@ -1,0 +1,11 @@
+[01m[K/home/user/ros2_ws/src/get_object_pose_action_client/src/get_object_pose_action_client.cpp:[m[K In member function '[01m[Kvoid GetObjectPoseActionClient::feedback_callback(rclcpp_action::ClientGoalHandle<grasping_msgs::action::FindGraspableObjects>::SharedPtr, std::shared_ptr<const grasping_msgs::action::FindGraspableObjects_Feedback_<std::allocator<void> > >)[m[K':
+[01m[K/home/user/ros2_ws/src/get_object_pose_action_client/src/get_object_pose_action_client.cpp:108:129:[m[K [01;35m[Kwarning: [m[Kunused parameter '[01m[Kaction_feedback[m[K' [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  108 | e::SharedPtr, [01;35m[Kconst std::shared_ptr<const FindGraspableObjects::Feedback> action_feedback[m[K)
+      |               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+
+[31mCMake Error at cmake_install.cmake:66 (file):
+  file INSTALL cannot find
+  "/home/user/ros2_ws/src/get_object_pose_action_client/launch": No such file
+  or directory.
+
+[0m
